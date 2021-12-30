@@ -1,5 +1,7 @@
 cudnn = https://developer.nvidia.com/rdp/cudnn-archive#a-collapse765-10
 
+install the relevant cuDNN version for your CUDA, im 10.2 so im installing Download cuDNN v8.3.0 (November 3rd, 2021), for CUDA 10.2 (https://developer.nvidia.com/compute/machine-learning/cudnn/secure/8.3.0/10.2_20211101/cudnn-10.2-windows10-x64-v8.3.0.98.zip)
+
 make sure you have logged in, creating an account is free.
 
 ![image](https://user-images.githubusercontent.com/81003470/147714728-a81e015e-4422-41ba-a8ec-b16b7ac397ae.png)
