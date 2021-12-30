@@ -7,3 +7,7 @@ In the URL entry box type: https://github.com/slyautomation/osrs_yolov5/
 Then Select 'Clone'.
 
 ![image](https://user-images.githubusercontent.com/81003470/147744932-cd5f3aef-27c9-43f8-bf90-cf7643638601.png)
+
+Once the Project is open, using the top banner; go to 'File', then 'Settings'.
+
+![image](https://user-images.githubusercontent.com/81003470/147745112-34c1b0e3-002d-4682-9eba-1360ada6c573.png)
