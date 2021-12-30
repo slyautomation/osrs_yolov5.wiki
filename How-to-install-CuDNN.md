@@ -6,6 +6,8 @@ make sure you have logged in, creating an account is free.
 
 Extract the zip file just downloaded for cuDNN:
 
+![image](https://user-images.githubusercontent.com/81003470/147715323-62f7558d-d23f-4ac3-8fd5-b572e3bd366d.png)
+
 Copy contents including folders:
 
 ![image](https://user-images.githubusercontent.com/81003470/147715159-b9de83e0-9fd2-4853-93c6-e0ab84ab661d.png)
