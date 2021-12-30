@@ -11,3 +11,7 @@ Then Select 'Clone'.
 Once the Project is open, using the top banner; go to 'File', then 'Settings'.
 
 ![image](https://user-images.githubusercontent.com/81003470/147745112-34c1b0e3-002d-4682-9eba-1360ada6c573.png)
+
+On the settings window, under the section 'Project', select Python Intrepreter and click on the cog icon
+
+![image](https://user-images.githubusercontent.com/81003470/147745262-db811c65-b470-4c69-b35f-ca706287d0ea.png)
