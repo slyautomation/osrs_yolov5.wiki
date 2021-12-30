@@ -15,3 +15,7 @@ Once the Project is open, using the top banner; go to 'File', then 'Settings'.
 On the settings window, under the section 'Project', select Python Intrepreter and click on the cog icon
 
 ![image](https://user-images.githubusercontent.com/81003470/147745262-db811c65-b470-4c69-b35f-ca706287d0ea.png)
+
+click 'Add...'
+
+![image](https://user-images.githubusercontent.com/81003470/147745345-81e64332-cc1f-4e44-ab10-0a1b2a3f1e3c.png)
