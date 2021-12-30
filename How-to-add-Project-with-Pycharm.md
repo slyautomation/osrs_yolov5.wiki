@@ -1,3 +1,9 @@
 Open Pycharm and close any existing projects and select 'Get from VCS'
 
 ![image](https://user-images.githubusercontent.com/81003470/147744787-8f9d8bca-bde3-45db-b280-38fd7025f61b.png)
+
+In the URL entry box type: https://github.com/slyautomation/osrs_yolov5/
+
+Then Select 'Clone'.
+
+![image](https://user-images.githubusercontent.com/81003470/147744932-cd5f3aef-27c9-43f8-bf90-cf7643638601.png)
