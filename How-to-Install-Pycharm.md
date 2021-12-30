@@ -6,7 +6,7 @@ once downloaded: click on the file to start ithe installisation:
 
 ![image](https://user-images.githubusercontent.com/81003470/147712917-e0f87af5-9f67-4fff-a490-4e0958a56871.png)
 
-the installisation program will start click on the next buttons, if applicable uninstall any previous version and 'Uninstall Silently to ensure no settings are lost by checking the boxes:
+the Installation program will start click on the next buttons, if applicable uninstall any previous version and 'Uninstall Silently to ensure no settings are lost by checking the boxes:
 
 ![image](https://user-images.githubusercontent.com/81003470/147713017-9786df65-773c-4852-8b0c-f9929938fffd.png)
 
