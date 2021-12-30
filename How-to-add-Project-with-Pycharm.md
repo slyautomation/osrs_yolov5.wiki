@@ -16,6 +16,10 @@ On the settings window, under the section 'Project', select Python Intrepreter a
 
 ![image](https://user-images.githubusercontent.com/81003470/147745262-db811c65-b470-4c69-b35f-ca706287d0ea.png)
 
+Select 'New environment' option, make sure the location is the same as the project's and then click ok.
+
+![image](https://user-images.githubusercontent.com/81003470/147745521-ceb45683-290e-4cee-ab03-d41f7dfbbff3.png)
+
 click 'Add...'
 
 ![image](https://user-images.githubusercontent.com/81003470/147745345-81e64332-cc1f-4e44-ab10-0a1b2a3f1e3c.png)
