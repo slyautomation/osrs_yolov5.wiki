@@ -23,3 +23,7 @@ Select 'New environment' option, make sure the location is the same as the proje
 click 'Add...'
 
 ![image](https://user-images.githubusercontent.com/81003470/147745345-81e64332-cc1f-4e44-ab10-0a1b2a3f1e3c.png)
+
+Select the option 'New Environment', make sure the address is the same as the Project's and click ok
+
+![image](https://user-images.githubusercontent.com/81003470/147745521-ceb45683-290e-4cee-ab03-d41f7dfbbff3.png)
