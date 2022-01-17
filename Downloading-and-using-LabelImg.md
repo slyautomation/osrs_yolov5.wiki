@@ -9,3 +9,7 @@ Open downloaded zip file and extract the contents to the desktop or the default 
 ![image](https://user-images.githubusercontent.com/81003470/149759331-059482ec-117a-440a-addd-377985ccc85f.png)
 
 ![image](https://user-images.githubusercontent.com/81003470/149759738-73138ccb-9b96-45e8-b107-fa5228892279.png)
+
+Open the application lableImg.exe
+
+![image](https://user-images.githubusercontent.com/81003470/149767095-48faad43-57c5-4aa9-9f24-b51829c2fb20.png)
