@@ -4,7 +4,7 @@ Click the link of the latest version for your os (windows or linux), i'm using <
 
 ![image](https://user-images.githubusercontent.com/81003470/149758998-1ce286e2-5fa2-4090-8c83-c5804d6fe630.png)
 
-Open downloaded zip file and extract the contents.
+Open downloaded zip file and extract the contents to the desktop or the default user folder.
 
 ![image](https://user-images.githubusercontent.com/81003470/149759331-059482ec-117a-440a-addd-377985ccc85f.png)
 
