@@ -7,3 +7,5 @@ Click the link of the latest version for your os (windows or linux), i'm using <
 Open downloaded zip file and extract the contents.
 
 ![image](https://user-images.githubusercontent.com/81003470/149759331-059482ec-117a-440a-addd-377985ccc85f.png)
+
+![image](https://user-images.githubusercontent.com/81003470/149759738-73138ccb-9b96-45e8-b107-fa5228892279.png)
