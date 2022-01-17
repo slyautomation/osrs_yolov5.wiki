@@ -1,0 +1,5 @@
+labelImg = https://tzutalin.github.io/labelImg/
+
+Click the link of the latest version for your os (windows or linux), i'm using <a href src="https://www.dropbox.com/s/kqoxr10l3rkstqd/windows_v1.8.0.zip?dl=1">Windows_v1.8.0</a>
+
+![image](https://user-images.githubusercontent.com/81003470/149758998-1ce286e2-5fa2-4090-8c83-c5804d6fe630.png)
