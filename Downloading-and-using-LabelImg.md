@@ -1,3 +1,4 @@
+## Download and INstall LabelImg
 labelImg = https://tzutalin.github.io/labelImg/
 
 Click the link of the latest version for your os (windows or linux), i'm using <a href src="https://www.dropbox.com/s/kqoxr10l3rkstqd/windows_v1.8.0.zip?dl=1">Windows_v1.8.0</a>.
@@ -10,10 +11,18 @@ Open downloaded zip file and extract the contents to the desktop or the default 
 
 ![image](https://user-images.githubusercontent.com/81003470/149759738-73138ccb-9b96-45e8-b107-fa5228892279.png)
 
+## Using LabelImg
+
 Open the application lableImg.exe
 
 ![image](https://user-images.githubusercontent.com/81003470/149767095-48faad43-57c5-4aa9-9f24-b51829c2fb20.png)
 
+Click on 'Open Dir' and locate the images to be used for training the object detection model. 
+
+Also click 'Change Save Dir' to the same location  
+
+![image](https://user-images.githubusercontent.com/81003470/149889780-699427c7-c867-4c95-add8-8b5512dbf481.png)
+ 
 ## Using screenshot loop to capture screen images for training model
 
 if you need to capture images of the screen for the training model, open and run the script <a href src="https://github.com/slyautomation/osrs_yolov5/blob/main/screenshot_loop.py">screenshot_loop.py</a>
