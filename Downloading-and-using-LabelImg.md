@@ -16,7 +16,7 @@ Open the application lableImg.exe
 
 ## Using screenshot loop to capture screen images for training model
 
-if you to capture images of the screen for the training model, open and run the script <a href src="https://github.com/slyautomation/osrs_yolov5/blob/main/screenshot_loop.py">screenshot_loop.py</a>
+if you need to capture images of the screen for the training model, open and run the script <a href src="https://github.com/slyautomation/osrs_yolov5/blob/main/screenshot_loop.py">screenshot_loop.py</a>
 
 Make sure to change the settings to suit your needs:
 
