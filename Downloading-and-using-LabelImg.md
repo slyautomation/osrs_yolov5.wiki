@@ -1,4 +1,18 @@
-## Download and INstall LabelImg
+## Using screenshot loop to capture screen images for training model
+
+if you need to capture images of the screen for the training model, open and run the script <a href src="https://github.com/slyautomation/osrs_yolov5/blob/main/screenshot_loop.py">screenshot_loop.py</a>
+
+Make sure to change the settings to suit your needs:
+
+```monitor = {"top": 40, "left": 0, "width": 800, "height": 640} # adjust to align with your monitor or screensize that you want to capture```
+
+```img = 0 # used to determine a count of the images; if starting the loop again make sure to change this number greater than the last saved image e.g below img = 10```
+
+![image](https://user-images.githubusercontent.com/81003470/149888866-39650aca-4e8c-4a28-a942-b71a78ca1c4b.png)
+
+```mob = 'cow' # change to the name of the object/mob to detect and train for.```
+
+## Download and Install LabelImg
 labelImg = https://tzutalin.github.io/labelImg/
 
 Click the link of the latest version for your os (windows or linux), i'm using <a href src="https://www.dropbox.com/s/kqoxr10l3rkstqd/windows_v1.8.0.zip?dl=1">Windows_v1.8.0</a>.
@@ -23,18 +37,6 @@ Also click 'Change Save Dir' and change the folder to the same location, this wi
 
 ![image](https://user-images.githubusercontent.com/81003470/149889780-699427c7-c867-4c95-add8-8b5512dbf481.png)
  
-## Using screenshot loop to capture screen images for training model
 
-if you need to capture images of the screen for the training model, open and run the script <a href src="https://github.com/slyautomation/osrs_yolov5/blob/main/screenshot_loop.py">screenshot_loop.py</a>
-
-Make sure to change the settings to suit your needs:
-
-```monitor = {"top": 40, "left": 0, "width": 800, "height": 640} # adjust to align with your monitor or screensize that you want to capture```
-
-```img = 0 # used to determine a count of the images; if starting the loop again make sure to change this number greater than the last saved image e.g below img = 10```
-
-![image](https://user-images.githubusercontent.com/81003470/149888866-39650aca-4e8c-4a28-a942-b71a78ca1c4b.png)
-
-```mob = 'cow' # change to the name of the object/mob to detect and train for.```
 
 
