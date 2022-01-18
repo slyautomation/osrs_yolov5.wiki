@@ -22,8 +22,10 @@ Make sure to change the settings to suit your needs:
 
 monitor = {"top": 40, "left": 0, "width": 800, "height": 640} # adjust to align with your monitor or screensize that you want to capture
 
-img = 0 # used to determine a count of the images if starting the loop again make sure to change this number greater than the last saved image e.g below img = 10:
+img = 0 # used to determine a count of the images; if starting the loop again make sure to change this number greater than the last saved image e.g below img = 10:
 
 ![image](https://user-images.githubusercontent.com/81003470/149888866-39650aca-4e8c-4a28-a942-b71a78ca1c4b.png)
+
+mob = 'cow' # change to the name of the object/mob to detect and train for.
 
 
