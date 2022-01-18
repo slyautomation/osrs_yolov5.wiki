@@ -19,7 +19,7 @@ Open the application lableImg.exe
 
 Click on 'Open Dir' and locate the images to be used for training the object detection model. 
 
-Also click 'Change Save Dir' to the same location  
+Also click 'Change Save Dir' and change the folder to the same location, this will ensure the yolo labels are saved in the same place.  
 
 ![image](https://user-images.githubusercontent.com/81003470/149889780-699427c7-c867-4c95-add8-8b5512dbf481.png)
  
