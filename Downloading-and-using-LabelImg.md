@@ -13,3 +13,8 @@ Open downloaded zip file and extract the contents to the desktop or the default 
 Open the application lableImg.exe
 
 ![image](https://user-images.githubusercontent.com/81003470/149767095-48faad43-57c5-4aa9-9f24-b51829c2fb20.png)
+
+## Using screenshot loop
+
+if relevant run the script <a href src="https://github.com/slyautomation/osrs_yolov5/blob/main/screenshot_loop.py">screenshot_loop.py</a>
+
