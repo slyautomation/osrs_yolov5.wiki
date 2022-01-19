@@ -49,3 +49,8 @@ if using the ```screenshot_loop.py``` script change the directory for both 'open
 Click on the create Rectbox button or use the keyboard shortcut W, type the desired name for the annoted object and click ok.
 
 ![image](https://user-images.githubusercontent.com/81003470/150092537-fdb8936d-3f72-40d2-bfda-f82e8f2347cf.png)
+
+The right section is all the annoted objects with the names and in the lower right section is the path to all the images in the current directory selected.
+
+
+![image](https://user-images.githubusercontent.com/81003470/150092995-7acd1b77-0127-49dd-a2b6-5a523791b522.png)
