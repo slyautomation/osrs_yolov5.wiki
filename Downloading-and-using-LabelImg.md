@@ -42,6 +42,6 @@ Also click 'Change Save Dir' and change the folder to the same location, this wi
 
 ![image](https://user-images.githubusercontent.com/81003470/149889780-699427c7-c867-4c95-add8-8b5512dbf481.png)
  
-
+if using the ```screenshot_loop.py``` script change the directory to the pycharm directory then to the ```osrs_yolov5/datasets/osrs``` folder.
 
 
