@@ -12,6 +12,11 @@ Make sure to change the settings to suit your needs:
 
 ```mob = 'cow' # change to the name of the object/mob to detect and train for.```
 
+Run the script, images will be saved under ```datasets/osrs```
+
+![image](https://user-images.githubusercontent.com/81003470/150087109-95c4eff9-481e-4910-8b15-5675cadc38b6.png)
+
+
 ## Download and Install LabelImg
 labelImg = https://tzutalin.github.io/labelImg/
 
