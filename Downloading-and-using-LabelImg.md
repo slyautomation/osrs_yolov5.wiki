@@ -45,3 +45,7 @@ Also click 'Change Save Dir' and change the folder to the same location, this wi
 if using the ```screenshot_loop.py``` script change the directory for both 'open Dir' and 'Change Save DIr' to the pycharm directory then to the ```osrs_yolov5/datasets/osrs``` folder.
 
 ![image](https://user-images.githubusercontent.com/81003470/150091706-db2f4f4a-2620-434c-8d69-97981fdf0327.png)
+
+Click on the create Rectbox button or use the keyboard shortcut W, type the desired name for the annoted object and click ok.
+
+![image](https://user-images.githubusercontent.com/81003470/150092537-fdb8936d-3f72-40d2-bfda-f82e8f2347cf.png)
