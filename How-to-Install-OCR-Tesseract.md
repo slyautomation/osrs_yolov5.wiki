@@ -13,7 +13,7 @@ Open and Run all the installation steps (click next on prompts).
 
 ## MacOS/Linux
 
-Using <a href src"https://brew.sh/"> install Homebrew</a>
+Using <a href src="https://brew.sh/">install Homebrew</a>
 
 in the terminal command type:
 
