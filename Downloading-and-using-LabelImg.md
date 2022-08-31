@@ -18,7 +18,7 @@ Run the script, images will be saved under ```datasets/osrs```
 
 
 ## Download and Install LabelImg
-labelImg = https://tzutalin.github.io/labelImg/
+labelImg = https://github.com/heartexlabs/labelImg/releases
 
 Click the link of the latest version for your os (windows or linux), i'm using <a href="https://www.dropbox.com/s/kqoxr10l3rkstqd/windows_v1.8.0.zip?dl=1">Windows_v1.8.0</a>.
 
